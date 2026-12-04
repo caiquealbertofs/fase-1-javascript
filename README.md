@@ -1,49 +1,43 @@
 # Backend com JavaScript: do zero ao primeiro emprego
 
-Repositório de estudo de uma pessoa aprendendo backend com JavaScript (Node.js) do zero, ao longo de 24 semanas. O objetivo do projeto é **aprender sem precisar pagar por uma IA**, usando os planos gratuitos, e deixar o processo documentado para que outras pessoas possam seguir o mesmo caminho.
+Repositório de estudo de backend com JavaScript (Node.js), feito do zero ao longo de 24 semanas com ajuda de IA (uma como instrutora, outra como tutora), usando planos gratuitos. O processo fica documentado para que outras pessoas possam seguir o mesmo caminho. Os arquivos são tentativas de quem está aprendendo, não gabarito.
 
 ## Como funciona o estudo
 
-O estudo usa duas IAs com papéis diferentes:
-
-- **Instrutora:** apresenta a teoria, organiza o conteúdo, propõe exercícios, revisa o código e registra o progresso.
+- **Instrutora:** apresenta a teoria, propõe exercícios, revisa o código e registra o progresso.
 - **Tutora:** acompanha a resolução dos exercícios, ajudando no raciocínio sem entregar a resposta.
 
-O arquivo [`CONTEXTO.md`](CONTEXTO.md) guarda o plano, os acordos de trabalho e o progresso. Para continuar o estudo em uma conversa nova, anexe esse arquivo e peça para a IA ler o contexto e continuar.
+O arquivo [`CONTEXTO.md`](CONTEXTO.md) guarda o plano, os acordos de trabalho e o progresso. Para continuar em uma conversa nova, anexe esse arquivo e peça para a IA ler o contexto e continuar.
 
-## Transparência sobre o uso de IA
+## Conteúdo
 
-Todo exercício deste repositório conta como feito **com auxílio**, a menos que esteja indicado o contrário. O status de cada dia no `CONTEXTO.md` diferencia: **apresentado**, **concluído com ajuda** e **demonstrado com autonomia**. Os arquivos aqui são tentativas de quem está aprendendo, não gabarito.
+### `semana-1/`: fundamentos de JavaScript
 
-## Estrutura
+| Pasta | Conteúdo |
+|---|---|
+| `dia1/` | Variáveis (`var`, `let`, `const`), tipos de dados, template literals, operador ternário, condicionais |
+| `dia2/` | Loops (`for`, `while`), funções e arrow functions. Projeto: calculadora de gorjeta |
+| `dia3/` | Arrays e objetos, `map`/`filter`/`find`/`reduce`, destructuring, spread. Projeto: sistema de notas |
+| `dia4/` | Módulos (CommonJS), erros customizados e `try/catch`, Git. Calculadora modularizada |
+| `dia5/` | Assincronismo: callbacks, Promises e `async/await`, `fetch`. Projeto: buscador de CEP |
 
-```
-fase-1/
-├── CONTEXTO.md
-├── README.md
-├── semana-1/          # variáveis, loops, funções, arrays, objetos, módulos, erros, assincronismo
-├── semana-2/
-│   ├── dia2/          # guia do Exercism (README.md)
-│   ├── dia3/          # leituras e experimentos
-│   ├── dia4/          # projeto biblioteca (persistência em JSON)
-│   └── dia5/
-└── semana-3/
-    ├── dia1/          # reduce
-    ├── dia2/          # closures
-    ├── dia3/          # RegEx
-    └── dia4/          # servidor HTTP com Node puro
-```
+### `semana-2/`: consolidação
 
-## Progresso
+| Pasta | Conteúdo |
+|---|---|
+| `dia2/` | Guia do Exercism ([`README.md`](semana-2/dia2/README.md)) |
+| `dia3/` | Leituras e experimentos sobre métodos de string, array e operadores |
+| `dia4/` | Projeto biblioteca com persistência em arquivo JSON |
+| `dia5/` | Checkpoint de fundamentos e `agruparPor` |
 
-| Semana | Tema | Status |
-|---|---|---|
-| 1 | Fundamentos de JavaScript e assincronismo | Conteúdo entregue; revisão de código parcial |
-| 2 | Consolidação: Exercism, projeto biblioteca, checkpoint | Concluída, com pendências registradas |
-| 3 | `reduce`, closures, RegEx, HTTP com Node puro | Em andamento (Dias 1 a 3 concluídos) |
-| 4 em diante | Express, banco de dados, autenticação, projeto final | A fazer |
+### `semana-3/`
 
-O detalhe de cada dia, incluindo lacunas e pendências, está no `CONTEXTO.md`.
+| Pasta | Conteúdo |
+|---|---|
+| `dia1/` | `reduce` |
+| `dia2/` | Funções de ordem superior e closures |
+| `dia3/` | RegEx básico |
+| `dia4/` | Servidor HTTP com Node puro |
 
 ## Convenções
 
@@ -70,4 +64,4 @@ Os exercícios do Exercism são feitos fora deste repositório. O guia de instal
 1. Monte o ambiente (Node.js, Git, VS Code).
 2. Leia o `CONTEXTO.md` para entender o plano e a metodologia.
 3. Abra uma conversa com uma IA, anexe o `CONTEXTO.md` e substitua a seção "Sobre o aluno atual" pelos seus dados.
-4. Faça os exercícios por conta própria antes de pedir ajuda, e registre o que fez com ajuda e o que fez sozinho.
+4. Faça os exercícios por conta própria antes de pedir ajuda.
